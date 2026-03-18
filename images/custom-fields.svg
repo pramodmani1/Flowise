@@ -1,0 +1,225 @@
+<svg width="1440" height="1380" viewBox="0 0 1440 1380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1440" y2="1380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF4FF"/>
+      <stop offset="1" stop-color="#F8FBFF"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 54px "Inter", "Segoe UI", Arial, sans-serif; fill: #1D2B45; }
+      .subtitle { font: 400 20px "Inter", "Segoe UI", Arial, sans-serif; fill: #556B8B; }
+      .label { font: 600 15px "Inter", "Segoe UI", Arial, sans-serif; fill: #253754; }
+      .badgeText { font: 600 12px "Inter", "Segoe UI", Arial, sans-serif; fill: #2F5FAF; }
+      .placeholder { font: 400 13px "Inter", "Segoe UI", Arial, sans-serif; fill: #6F83A3; }
+      .toggleText { font: 600 13px "Inter", "Segoe UI", Arial, sans-serif; fill: #4D6387; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="1380" fill="url(#bgGradient)"/>
+  <rect x="60" y="46" width="1320" height="1288" rx="28" fill="#FFFFFF" stroke="#D9E4F2" stroke-width="2"/>
+
+  <text x="100" y="120" class="title">Custom Fields</text>
+  <text x="100" y="155" class="subtitle">20 evenly spaced fields with balanced alignment</text>
+
+  <!-- Row 1 -->
+  <g>
+    <rect x="100" y="210" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="238" class="label">Aurora Alias</text>
+    <rect x="542" y="224" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="239" text-anchor="middle" class="badgeText">Single-line Text</text>
+    <rect x="122" y="246" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="269" class="placeholder">Type a short value...</text>
+  </g>
+  <g>
+    <rect x="740" y="210" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="238" class="label">Sprint Summary</text>
+    <rect x="1182" y="224" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="239" text-anchor="middle" class="badgeText">Multi-line Text</text>
+    <rect x="762" y="244" width="556" height="40" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="260" class="placeholder">Outline objectives and context...</text>
+    <line x1="778" y1="268" x2="1030" y2="268" stroke="#C9D7EA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="778" y1="276" x2="980" y2="276" stroke="#D7E2F1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Row 2 -->
+  <g>
+    <rect x="100" y="318" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="346" class="label">Launch Day</text>
+    <rect x="542" y="332" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="347" text-anchor="middle" class="badgeText">Date Field</text>
+    <rect x="122" y="354" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="377" class="placeholder">2026-06-18</text>
+    <rect x="642" y="362" width="24" height="20" rx="5" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="648" y1="369" x2="660" y2="369" stroke="#9DB1CE" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="740" y="318" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="346" class="label">Support Window</text>
+    <rect x="1182" y="332" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="347" text-anchor="middle" class="badgeText">Time Field</text>
+    <rect x="762" y="354" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="377" class="placeholder">09:30 AM</text>
+    <circle cx="1304" cy="372" r="11" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="1304" y1="367" x2="1304" y2="372" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1304" y1="372" x2="1308" y2="375" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Row 3 -->
+  <g>
+    <rect x="100" y="426" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="454" class="label">Beta Access</text>
+    <rect x="542" y="440" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="455" text-anchor="middle" class="badgeText">Toggle Button</text>
+    <text x="122" y="484" class="toggleText">Enabled for approved users</text>
+    <rect x="596" y="458" width="82" height="30" rx="15" fill="#DBE7FF"/>
+    <circle cx="660" cy="473" r="12" fill="#3B6ED8"/>
+  </g>
+  <g>
+    <rect x="740" y="426" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="454" class="label">Contact Relay</text>
+    <rect x="1182" y="440" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="455" text-anchor="middle" class="badgeText">Email Field</text>
+    <rect x="762" y="462" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="485" class="placeholder">relay.team@example.com</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g>
+    <rect x="100" y="534" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="562" class="label">Callback Line</text>
+    <rect x="542" y="548" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="563" text-anchor="middle" class="badgeText">Phone Field</text>
+    <rect x="122" y="570" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="593" class="placeholder">+1 (415) 555-0189</text>
+  </g>
+  <g>
+    <rect x="740" y="534" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="562" class="label">Reference Portal</text>
+    <rect x="1182" y="548" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="563" text-anchor="middle" class="badgeText">Web Link Field</text>
+    <rect x="762" y="570" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="593" class="placeholder">https://portal.example.io/docs</text>
+  </g>
+
+  <!-- Row 5 -->
+  <g>
+    <rect x="100" y="642" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="670" class="label">Nebula Tag</text>
+    <rect x="542" y="656" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="671" text-anchor="middle" class="badgeText">Single-line Text</text>
+    <rect x="122" y="678" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="701" class="placeholder">Enter identifier...</text>
+  </g>
+  <g>
+    <rect x="740" y="642" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="670" class="label">Risk Notes</text>
+    <rect x="1182" y="656" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="671" text-anchor="middle" class="badgeText">Multi-line Text</text>
+    <rect x="762" y="676" width="556" height="40" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="692" class="placeholder">Capture blockers and mitigation...</text>
+    <line x1="778" y1="700" x2="1042" y2="700" stroke="#C9D7EA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="778" y1="708" x2="982" y2="708" stroke="#D7E2F1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Row 6 -->
+  <g>
+    <rect x="100" y="750" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="778" class="label">Renewal Date</text>
+    <rect x="542" y="764" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="779" text-anchor="middle" class="badgeText">Date Field</text>
+    <rect x="122" y="786" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="809" class="placeholder">2027-01-12</text>
+    <rect x="642" y="794" width="24" height="20" rx="5" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="648" y1="801" x2="660" y2="801" stroke="#9DB1CE" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="740" y="750" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="778" class="label">Check-In Time</text>
+    <rect x="1182" y="764" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="779" text-anchor="middle" class="badgeText">Time Field</text>
+    <rect x="762" y="786" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="809" class="placeholder">04:15 PM</text>
+    <circle cx="1304" cy="804" r="11" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="1304" y1="799" x2="1304" y2="804" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1304" y1="804" x2="1308" y2="807" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Row 7 -->
+  <g>
+    <rect x="100" y="858" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="886" class="label">Auto Publish</text>
+    <rect x="542" y="872" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="887" text-anchor="middle" class="badgeText">Toggle Button</text>
+    <text x="122" y="916" class="toggleText">Enable automatic release updates</text>
+    <rect x="596" y="890" width="82" height="30" rx="15" fill="#DDE8FF"/>
+    <circle cx="614" cy="905" r="12" fill="#8EA5C7"/>
+  </g>
+  <g>
+    <rect x="740" y="858" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="886" class="label">Escalation Email</text>
+    <rect x="1182" y="872" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="887" text-anchor="middle" class="badgeText">Email Field</text>
+    <rect x="762" y="894" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="917" class="placeholder">alerts@example.com</text>
+  </g>
+
+  <!-- Row 8 -->
+  <g>
+    <rect x="100" y="966" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="994" class="label">Emergency Number</text>
+    <rect x="542" y="980" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="995" text-anchor="middle" class="badgeText">Phone Field</text>
+    <rect x="122" y="1002" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="1025" class="placeholder">+44 20 7946 0821</text>
+  </g>
+  <g>
+    <rect x="740" y="966" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="994" class="label">Profile URL</text>
+    <rect x="1182" y="980" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="995" text-anchor="middle" class="badgeText">Web Link Field</text>
+    <rect x="762" y="1002" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="1025" class="placeholder">https://team.example.com/profile</text>
+  </g>
+
+  <!-- Row 9 -->
+  <g>
+    <rect x="100" y="1074" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="1102" class="label">Region Code</text>
+    <rect x="542" y="1088" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="1103" text-anchor="middle" class="badgeText">Single-line Text</text>
+    <rect x="122" y="1110" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="1133" class="placeholder">Type a region key...</text>
+  </g>
+  <g>
+    <rect x="740" y="1074" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="1102" class="label">Usage Story</text>
+    <rect x="1182" y="1088" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="1103" text-anchor="middle" class="badgeText">Multi-line Text</text>
+    <rect x="762" y="1108" width="556" height="40" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="1124" class="placeholder">Describe the customer scenario...</text>
+    <line x1="778" y1="1132" x2="1044" y2="1132" stroke="#C9D7EA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="778" y1="1140" x2="982" y2="1140" stroke="#D7E2F1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Row 10 -->
+  <g>
+    <rect x="100" y="1182" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="122" y="1210" class="label">Review Date</text>
+    <rect x="542" y="1196" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="611" y="1211" text-anchor="middle" class="badgeText">Date Field</text>
+    <rect x="122" y="1218" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="138" y="1241" class="placeholder">2026-11-05</text>
+    <rect x="642" y="1226" width="24" height="20" rx="5" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="648" y1="1233" x2="660" y2="1233" stroke="#9DB1CE" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="740" y="1182" width="600" height="92" rx="16" fill="#F9FBFF" stroke="#D3DFF0"/>
+    <text x="762" y="1210" class="label">Quiet Hours Start</text>
+    <rect x="1182" y="1196" width="138" height="22" rx="11" fill="#E9F1FF"/>
+    <text x="1251" y="1211" text-anchor="middle" class="badgeText">Time Field</text>
+    <rect x="762" y="1218" width="556" height="36" rx="10" fill="#FFFFFF" stroke="#C8D6EA"/>
+    <text x="778" y="1241" class="placeholder">11:00 PM</text>
+    <circle cx="1304" cy="1236" r="11" fill="#EEF3FC" stroke="#C8D6EA"/>
+    <line x1="1304" y1="1231" x2="1304" y2="1236" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1304" y1="1236" x2="1308" y2="1239" stroke="#8EA5C7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
